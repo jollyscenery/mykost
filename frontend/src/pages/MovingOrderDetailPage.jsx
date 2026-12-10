@@ -421,8 +421,8 @@ export default function MovingOrderDetailPage() {
                 </div>
                 <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                   {order.photo_urls.map((url, i) => (
-                    <a key={i} href={`http://localhost:5000${url}`} target="_blank" rel="noopener noreferrer">
-                      <img src={`http://localhost:5000${url}`} alt="barang"
+                    <a key={i} href={`${import.meta.env.VITE_API_URL}${url}`} target="_blank" rel="noopener noreferrer">
+                      <img src={`${import.meta.env.VITE_API_URL}${url}`} alt="barang"
                         style={{ width: 80, height: 80, objectFit: 'cover', borderRadius: 'var(--r-sm)', border: '1px solid var(--line)' }} />
                     </a>
                   ))}
@@ -441,8 +441,8 @@ export default function MovingOrderDetailPage() {
                     </div>
                     <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 8 }}>
                       {(order.pickup_photo_urls || []).map((url, i) => (
-                        <a key={i} href={`http://localhost:5000${url}`} target="_blank" rel="noopener noreferrer">
-                          <img src={`http://localhost:5000${url}`} alt="pickup"
+                        <a key={i} href={`${import.meta.env.VITE_API_URL}${url}`} target="_blank" rel="noopener noreferrer">
+                          <img src={`${import.meta.env.VITE_API_URL}${url}`} alt="pickup"
                             style={{ width: 80, height: 80, objectFit: 'cover', borderRadius: 'var(--r-sm)', border: '1px solid var(--line)' }} />
                         </a>
                       ))}
@@ -474,8 +474,8 @@ export default function MovingOrderDetailPage() {
                     </div>
                     <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 8 }}>
                       {(order.delivery_photo_urls || []).map((url, i) => (
-                        <a key={i} href={`http://localhost:5000${url}`} target="_blank" rel="noopener noreferrer">
-                          <img src={`http://localhost:5000${url}`} alt="delivery"
+                        <a key={i} href={`${import.meta.env.VITE_API_URL}${url}`} target="_blank" rel="noopener noreferrer">
+                          <img src={`${import.meta.env.VITE_API_URL}${url}`} alt="delivery"
                             style={{ width: 80, height: 80, objectFit: 'cover', borderRadius: 'var(--r-sm)', border: '1px solid var(--line)' }} />
                         </a>
                       ))}
@@ -713,7 +713,7 @@ export default function MovingOrderDetailPage() {
                     <div style={{ color: 'var(--ink-mute)' }}>{new Date(r.created_at).toLocaleString('id-ID')}</div>
                     {r.photo_url && (
                       <img
-                        src={`http://localhost:5000${r.photo_url}`}
+                        src={`${import.meta.env.VITE_API_URL}${r.photo_url}`}
                         alt="bukti"
                         style={{ marginTop: 8, width: 120, height: 80, objectFit: 'cover', borderRadius: 'var(--r-xs)', border: '1px solid var(--line)' }}
                       />
