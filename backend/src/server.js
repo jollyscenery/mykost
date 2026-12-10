@@ -6,6 +6,7 @@ const path = require('path');
 const runMigrations = require('./db/migrate');
 
 const app = express();
+app.set('trust proxy', 1);
 
 app.use(cors({ origin: '*' }));
 app.use(express.json());
